@@ -1,0 +1,14 @@
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.UI\bin\Debug\net8.0\DatabaseProject.UI.exe
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.UI\bin\Debug\net8.0\DatabaseProject.UI.deps.json
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.UI\bin\Debug\net8.0\DatabaseProject.UI.runtimeconfig.json
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.UI\bin\Debug\net8.0\DatabaseProject.UI.dll
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.UI\bin\Debug\net8.0\DatabaseProject.UI.pdb
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.UI\obj\Debug\net8.0\DatabaseProject.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.UI\obj\Debug\net8.0\DatabaseProject.UI.AssemblyInfoInputs.cache
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.UI\obj\Debug\net8.0\DatabaseProject.UI.AssemblyInfo.cs
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.UI\obj\Debug\net8.0\DatabaseProject.UI.csproj.CoreCompileInputs.cache
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.UI\obj\Debug\net8.0\DatabaseProject.UI.dll
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.UI\obj\Debug\net8.0\refint\DatabaseProject.UI.dll
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.UI\obj\Debug\net8.0\DatabaseProject.UI.pdb
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.UI\obj\Debug\net8.0\DatabaseProject.UI.genruntimeconfig.cache
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.UI\obj\Debug\net8.0\ref\DatabaseProject.UI.dll

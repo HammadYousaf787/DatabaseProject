@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  
+  <ItemGroup>
+    <ProjectReference Include="..\DatabaseProject.Models\DatabaseProject.Models.csproj" />
+    <ProjectReference Include="..\DatabaseProject.DAL\DatabaseProject.DAL.csproj" />
+  </ItemGroup>
+  
+  <ItemGroup>
+  
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.0" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,24 @@
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.Models\bin\Debug\net10.0\DatabaseProject.Models.deps.json
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.Models\bin\Debug\net10.0\DatabaseProject.Models.dll
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.Models\bin\Debug\net10.0\DatabaseProject.Models.pdb
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.Models\obj\Debug\net10.0\DatabaseProject.Models.csproj.AssemblyReference.cache
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.Models\obj\Debug\net10.0\DatabaseProject.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.Models\obj\Debug\net10.0\DatabaseProject.Models.AssemblyInfoInputs.cache
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.Models\obj\Debug\net10.0\DatabaseProject.Models.AssemblyInfo.cs
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.Models\obj\Debug\net10.0\DatabaseProject.Models.csproj.CoreCompileInputs.cache
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.Models\obj\Debug\net10.0\DatabaseProject.Models.dll
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.Models\obj\Debug\net10.0\refint\DatabaseProject.Models.dll
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.Models\obj\Debug\net10.0\DatabaseProject.Models.pdb
+C:\hammad's_everything\academic\Databases\projectAttempt2\DatabaseProject\DatabaseProject.Models\obj\Debug\net10.0\ref\DatabaseProject.Models.dll
+E:\Uni\Fall 25-26\DB\Project\Phase_3\DatabaseProject.Models\bin\Debug\net10.0\DatabaseProject.Models.deps.json
+E:\Uni\Fall 25-26\DB\Project\Phase_3\DatabaseProject.Models\bin\Debug\net10.0\DatabaseProject.Models.dll
+E:\Uni\Fall 25-26\DB\Project\Phase_3\DatabaseProject.Models\bin\Debug\net10.0\DatabaseProject.Models.pdb
+E:\Uni\Fall 25-26\DB\Project\Phase_3\DatabaseProject.Models\obj\Debug\net10.0\DatabaseProject.Models.csproj.AssemblyReference.cache
+E:\Uni\Fall 25-26\DB\Project\Phase_3\DatabaseProject.Models\obj\Debug\net10.0\DatabaseProject.Models.GeneratedMSBuildEditorConfig.editorconfig
+E:\Uni\Fall 25-26\DB\Project\Phase_3\DatabaseProject.Models\obj\Debug\net10.0\DatabaseProject.Models.AssemblyInfoInputs.cache
+E:\Uni\Fall 25-26\DB\Project\Phase_3\DatabaseProject.Models\obj\Debug\net10.0\DatabaseProject.Models.AssemblyInfo.cs
+E:\Uni\Fall 25-26\DB\Project\Phase_3\DatabaseProject.Models\obj\Debug\net10.0\DatabaseProject.Models.csproj.CoreCompileInputs.cache
+E:\Uni\Fall 25-26\DB\Project\Phase_3\DatabaseProject.Models\obj\Debug\net10.0\DatabaseProject.Models.dll
+E:\Uni\Fall 25-26\DB\Project\Phase_3\DatabaseProject.Models\obj\Debug\net10.0\refint\DatabaseProject.Models.dll
+E:\Uni\Fall 25-26\DB\Project\Phase_3\DatabaseProject.Models\obj\Debug\net10.0\DatabaseProject.Models.pdb
+E:\Uni\Fall 25-26\DB\Project\Phase_3\DatabaseProject.Models\obj\Debug\net10.0\ref\DatabaseProject.Models.dll

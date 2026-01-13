@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DatabaseProject.BLL/DatabaseProject.BLL.csproj" />
+  <Project Path="DatabaseProject.DAL/DatabaseProject.DAL.csproj" />
+  <Project Path="DatabaseProject.Models/DatabaseProject.Models.csproj" />
+  <Project Path="DatabaseProject.UI/DatabaseProject.UI.csproj" />
+</Solution>
